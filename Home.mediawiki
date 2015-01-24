@@ -1,7 +1,6 @@
-[[Category:Math]]
 __TOC__
 
-==Complexos ==
+==Complex numbers ==
 
 :<math>z=a+bi = \operatorname{Re}(z) + \operatorname{Im}(z) i</math>
 
@@ -63,7 +62,7 @@ ou
 
 :<math>\frac{z_1}{z_2} = \frac{r_1}{r_2} e^{i(\varphi_1 - \varphi_2)} = \frac{r_1}{r_2} \left(\cos(\varphi_1 - \varphi_2) + i \sin(\varphi_1 - \varphi_2)\right)</math>
 
-Nota:
+Note:
 :<math>z^{-1} = \frac{1}{z} = \frac{\bar{z}}{r^2} = (a + bi)^{-1} = \frac{a-bi}{a^2+b^2} = \left( r e^{i(\varphi)} \right)^{-1} = \frac{1}{r} e^{i(-\varphi)}</math>
 
 ===Integer and fractional exponents===
@@ -72,7 +71,7 @@ Nota:
 
 :<math>\sqrt[n]{z} = \sqrt[n]r\, e^{i \left(\frac{\varphi+2k\pi}{n}\right)} = \sqrt[n]r \left( \cos \left(\frac{\varphi+2k\pi}{n}\right) + \sin \left(\frac{\varphi+2k\pi}{n}\right) i\right), k = 0..n-1</math>
 
-Casos particulares:
+Particular cases:
 
 :<math>z^0 = 1</math>
 
@@ -113,7 +112,7 @@ Also note that
 
 :<math>exp(y) \equiv w</math>
 
-Seja agora
+Let
 :<math>w_k = r e^{i(\theta + 2\pi k)} \equiv w</math>
 
 Altough <math>\exp(\log w_k) = w_k \equiv w</math>,
