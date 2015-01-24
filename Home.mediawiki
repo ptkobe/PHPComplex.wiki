@@ -186,7 +186,7 @@ a^c \, e^{i (d \log a)}, & a > 0 \\
 r^c e^{i (c(\theta + 2 \pi k))}
 </math>
 
-:<math>z \in \mathbb{Z} \and c = 0, {w_k}^z = 
+:<math>z \in \mathbb{Z} \land c = 0, {w_k}^z = 
 e^{-d (\theta + 2 \pi k)} e^{i (d \log r)}
 </math>
 
