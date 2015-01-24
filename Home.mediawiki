@@ -168,9 +168,9 @@ y = \log( w_k ) = |\log w_k| e^{i (\theta_y + 2\pi t)}
 :<math>
 \begin{cases}
 |y| = \sqrt{ \log( r )^2 + (\theta + 2\pi k)^2 } \\
-\theta_{y,k}^* = atan2 \\
+\theta_y^* = atan2 \\
 s_y = k \\
-\theta_y = \theta_{y,k}^* + 2\pi s_y = \theta_{y,k}^* + 2\pi k
+\theta_y = \theta_y^* + 2\pi s_y = \theta_y^* + 2\pi k
 \end{cases}, \{k, t, s_y\} \in \mathbb{Z}
 </math>
 :<math>
