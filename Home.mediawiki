@@ -169,7 +169,11 @@ s_y = k \\
 </math>
 
 :<math>{w_k}^z = e^{z \log w_k} = e^{z \cdot y} = \left( r^c e^{-d (\theta + 2 \pi k)} \right) e^{i (d \log r + c (\theta + 2 \pi k))} = v = |v| e^{\theta_v}, 
-, \{k, s_v\} \in \mathbb{Z}
+\begin{cases}
+|v| = r^c e^{-d (\theta + 2 \pi k)} \\
+\theta_v = d \log r + c (\theta + 2 \pi k) \\
+s_v = (\theta_v - \theta_v^*)/ (2 \pi) \\
+\end{cases}, \{k, s_v\} \in \mathbb{Z}
 </math>
 :<math>{w_k}^z = e^{z \log w_k} = e^{z \cdot y} = \left( r^c e^{-d (\theta + 2 \pi k)} \right) e^{i (d \log r + c (\theta + 2 \pi k))} = v = |v| e^{\theta_v}, 
 \begin{cases}
