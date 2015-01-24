@@ -168,19 +168,23 @@ s_y = k \\
 , \{k, t, s_y\} \in \mathbb{Z}
 </math>
 
-:<math>{w_k}^z = e^{z \log w_k} = e^{z \cdot y} = \left( r^c e^{-d (\theta + 2 \pi k)} \right) e^{i (d \log r + c (\theta + 2 \pi k))} = v = |v| e^{\theta_v}, 
+:<math>{w_k}^z = e^{z \log w_k} = e^{z \cdot y} = \left( r^c e^{-d (\theta + 2 \pi k)} \right) e^{i (d \log r + c (\theta + 2 \pi k))} = v = |v| e^{\theta_v}
+</math>
+:<math>
 \begin{cases}
 |v| = r^c e^{-d (\theta + 2 \pi k)} \\
 \theta_v = d \log r + c (\theta + 2 \pi k) \\
-s_v = (\theta_v - \theta_v^*)/ (2 \pi) \\
-\end{cases}, \{k, s_v\} \in \mathbb{Z}
+\theta_v^* = atan2 \\
+s_v = (\theta_v - \theta_v^*)/ (2 \pi) 
+\end{cases}
+, \{k, s_v\} \in \mathbb{Z}
 </math>
 :<math>{w_k}^z = e^{z \log w_k} = e^{z \cdot y} = \left( r^c e^{-d (\theta + 2 \pi k)} \right) e^{i (d \log r + c (\theta + 2 \pi k))} = v = |v| e^{\theta_v}, 
 \begin{cases}
 |v| = r^c e^{-d (\theta + 2 \pi k)} \\
 \theta_v = d \log r + c (\theta + 2 \pi k) \\
 \theta_v^* = \operatorname{atan2} \left( \frac{\cos(\theta_v)}{|v|} , \frac{\sin(\theta_v)}{|v|} \right) \\
-s_v = (\theta_v - \theta_v^*)/ (2 \pi) \\
+s_v = (\theta_v - \theta_v^*)/ (2 \pi) 
 \end{cases}
 , \{k, s_v\} \in \mathbb{Z}
 </math>
