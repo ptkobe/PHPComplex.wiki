@@ -122,13 +122,16 @@ Altough <math>\exp(\log w_k) = w_k \equiv w</math>,
 Every complex in the generic form:
 :<math>
 y = |\log w_k| e^{i( \theta_y + 2\pi t) },
+</math>
+:<math>
 \begin{cases}
 |y| = \sqrt{ \log( r )^2 + (\theta + 2\pi k)^2 } \\
-\theta_{y,k}^* = atan2 \\
 s_y = k \\
-\theta_y = \theta_{y,k}^* + 2\pi s_y = \theta_{y,k}^* + 2\pi k
+\theta_y^* = atan2 \\
+\theta_y = \theta_y^* + 2\pi s_y = \theta_{y,k}^* + 2\pi k
 \end{cases}
-, \{k,t\} \in \mathbb{Z}</math>
+, \{k,t\} \in \mathbb{Z}
+</math>
 
 :<math>
 y = |\log w_k| e^{i( \theta_y + 2\pi t) },
@@ -161,6 +164,8 @@ or, using ''w''<sub>k</sub>:
 :<math>\log w \equiv \log( w_k ) = \log( r ) + (\theta + 2\pi k) i</math>
 :<math>
 y = \log( w_k ) = |\log w_k| e^{i (\theta_y + 2\pi t)}
+</math>
+:<math>
 \begin{cases}
 |y| = \sqrt{ \log( r )^2 + (\theta + 2\pi k)^2 } \\
 \theta_{y,k}^* = atan2 \\
@@ -180,13 +185,14 @@ s_y = k \\
 </math>
 
 :<math>{w_k}^z = e^{z \log w_k} = e^{z \cdot y} = \left( r^c e^{-d (\theta + 2 \pi k)} \right) e^{i (d \log r + c (\theta + 2 \pi k))} = v = |v| e^{\theta_v}
+</math>
+:<math>
 \begin{cases}
 |v| = r^c e^{-d (\theta + 2 \pi k)} \\
 \theta_v = d \log r + c (\theta + 2 \pi k) \\
 \theta_v^* = atan2 \\
 s_v = (\theta_v - \theta_v^*)/ (2 \pi) 
-\end{cases}
-, \{k, s_v\} \in \mathbb{Z}
+\end{cases}, \{k, s_v\} \in \mathbb{Z}
 </math>
 
 :<math>{w_k}^z = e^{z \log w_k} = e^{z \cdot y} = \left( r^c e^{-d (\theta + 2 \pi k)} \right) e^{i (d \log r + c (\theta + 2 \pi k))} = v = |v| e^{\theta_v}, 
