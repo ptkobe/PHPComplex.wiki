@@ -34,7 +34,7 @@ i^4 &{}= 1, \quad &
 i^5 &{}= i,...
 \end{align}</math>
 
-===Addition and subtraction===
+==Addition and subtraction==
 
 Complex numbers are added by adding the real and imaginary parts of the summands. That is to say:
 
@@ -44,7 +44,7 @@ Similarly, subtraction is defined by
 
 :<math>(a+bi) - (c+di) = (a-c) + (b-d)i</math>
 
-===Multiplication===
+==Multiplication==
 The multiplication of two complex numbers is defined by the following formula:
 :<math>z_1 z_2 = (a+bi) (c+di) = (ac-bd) + (bc+ad)i </math>
 
@@ -52,7 +52,7 @@ ou
 
 :<math>z_1 z_2 = r_1 r_2 e^{i(\varphi_1 + \varphi_2)} = r_1 r_2 (\cos(\varphi_1 + \varphi_2) + i \sin(\varphi_1 + \varphi_2))</math>
 
-===Division===
+==Division==
 
 The division of two complex numbers is defined in terms of complex multiplication, which is described above, and real division.  Where at least one of <i>c</i> and <i>d</i> is non-zero:
 
@@ -186,7 +186,7 @@ a^c \, e^{i (d \log a)}, & a > 0 \\
 r^c e^{i (c(\theta + 2 \pi k))}
 </math>
 
-:<math>z \in \mathbb{Z} \land c = 0, {w_k}^z = 
+:<math>z \in \mathbb{Z} \and c = 0, {w_k}^z = 
 e^{-d (\theta + 2 \pi k)} e^{i (d \log r)}
 </math>
 
