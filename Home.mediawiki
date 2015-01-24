@@ -154,6 +154,10 @@ If ''z'' is decomposed as ''c'' + ''di'', then the formula for ''w''<sup>''z''</
 or, using ''w''<sub>k</sub>:
 :<math>\log w \equiv \log( w_k ) = \log( r ) + (\theta + 2\pi k) i</math>
 :<math>
+y = \log( w_k ) = |\log w_k| e^{i (\theta_y + 2\pi t)}
+, \{k, t, s_y\} \in \mathbb{Z}
+</math>
+:<math>
 y = \log( w_k ) = |\log w_k| e^{i (\theta_y + 2\pi t)},
 \begin{cases}
 |y| = \sqrt{ \log( r )^2 + (\theta + 2\pi k)^2 } \\
@@ -164,6 +168,9 @@ s_y = k \\
 , \{k, t, s_y\} \in \mathbb{Z}
 </math>
 
+:<math>{w_k}^z = e^{z \log w_k} = e^{z \cdot y} = \left( r^c e^{-d (\theta + 2 \pi k)} \right) e^{i (d \log r + c (\theta + 2 \pi k))} = v = |v| e^{\theta_v}, 
+, \{k, s_v\} \in \mathbb{Z}
+</math>
 :<math>{w_k}^z = e^{z \log w_k} = e^{z \cdot y} = \left( r^c e^{-d (\theta + 2 \pi k)} \right) e^{i (d \log r + c (\theta + 2 \pi k))} = v = |v| e^{\theta_v}, 
 \begin{cases}
 |v| = r^c e^{-d (\theta + 2 \pi k)} \\
